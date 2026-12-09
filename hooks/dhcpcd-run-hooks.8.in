@@ -42,6 +42,15 @@ and
 .Pa @SYSCONFDIR@/dhcpcd.exit-hook .
 The default install supplies hook scripts for configuring
 .Pa /etc/resolv.conf
+(or the file the
+.Ev resolv_conf
+variable names, which
+.Ic env
+in
+.Xr dhcpcd.conf 5
+or
+.Fl e
+can set)
 and the hostname.
 Your distribution may have included other hook scripts to say configure
 ntp or ypbind.
